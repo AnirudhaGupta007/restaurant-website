@@ -74,3 +74,20 @@ nav {
     margin-bottom: 2rem;
     opacity: 0.9;
 }
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: #e63946;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #d62839;
+}
