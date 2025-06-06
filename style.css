@@ -197,3 +197,10 @@ nav {
     outline: none;
     border-color: #e63946;
 }
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #1a1a2e;
+    color: #fff;
+}
