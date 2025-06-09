@@ -228,3 +228,13 @@ footer {
         padding: 3rem 5%;
     }
 }
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
