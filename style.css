@@ -204,3 +204,9 @@ footer {
     background-color: #1a1a2e;
     color: #fff;
 }
+
+@media (max-width: 1024px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
