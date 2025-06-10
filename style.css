@@ -212,6 +212,10 @@ footer {
 }
 
 @media (max-width: 768px) {
+    .hero {
+        padding: 0 1rem;
+    }
+
     .hero-content h1 {
         font-size: 2rem;
     }
