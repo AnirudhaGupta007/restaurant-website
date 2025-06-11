@@ -36,6 +36,7 @@ nav {
     font-size: 1.5rem;
     font-weight: 700;
     color: #e63946;
+    transition: color 0.2s;
 }
 
 .nav-links {
@@ -51,6 +52,7 @@ nav {
 
 .nav-links a:hover {
     color: #e63946;
+    transition: color 0.2s;
 }
 
 .hero {
@@ -161,6 +163,7 @@ nav {
     font-size: 1.2rem;
     font-weight: 600;
     color: #e63946;
+    transition: color 0.2s;
 }
 
 .contact {
@@ -196,6 +199,7 @@ nav {
 .contact-form textarea:focus {
     outline: none;
     border-color: #e63946;
+    transition: color 0.2s;
 }
 
 footer {
